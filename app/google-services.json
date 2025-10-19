@@ -1,0 +1,30 @@
+
+{
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:495740607339:android:9e2b23fff6751252aeca2e",
+        "android_client_info": {
+          "package_name": "com.example.smartparkingfinder"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCQZpaIkS5u4MNPvTlwwJIKrSFM2IFyPcY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1",
+  "project_info": {
+    "project_number": "495740607339",
+    "project_id": "smartparkingfinder-85fa4",
+    "storage_bucket": "smartparkingfinder-85fa4.firebasestorage.app"
+  }
+}
